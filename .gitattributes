@@ -1,0 +1,9 @@
+*.sh text eol=lf
+*.py text eol=lf
+*.yml text eol=lf
+*.kt text eol=lf
+*.kts text eol=lf
+gradlew text eol=lf
+*.jar binary
+*.webp binary
+*.png binary
