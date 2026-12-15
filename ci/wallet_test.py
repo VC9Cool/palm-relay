@@ -61,5 +61,11 @@ adb('shell', 'am', 'start', '-W', '-n', APP + '/.MainActivity')
 expect('01-connect', APP, 'Connect(?: with Seeker| wallet| to Seeker)?')
 expect('02-allow', WALLET, 'Authorize')
 expect('03-sign', APP, 'Sign message')
-expect('04-consent', WALLET, 'Sign message.s.|Authorize|Sign')
-expect('05-signed', APP, 'Signature: [1-9A-HJ-NP-Za-km-z]{85,89}', tap=False)
+expect('04-consent', WALLET, 'Authorize')
+signed = expect('05-signed', APP, 'Signature: [1-9A-HJ-NP-Za-km-z]{132,136}', tap=False)
+alphabet = '123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz'
+n = 0
+for char in signed.split(': ')[1]:
+    n = 58*n + alphabet.index(char)
+data = n.to_bytes((n.bit_length()+7)//8, 'big')
+assert data[:-64] == b'Hello from Kotlin Compose Minimal!'
