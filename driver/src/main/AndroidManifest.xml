@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <queries>
+        <package android:name="io.vc9.palmrelay" />
+        <package android:name="com.solana.mobilewalletadapter.fakewallet" />
+    </queries>
+    <application android:allowBackup="false" android:label="Palm Relay test host" />
+</manifest>

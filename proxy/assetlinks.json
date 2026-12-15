@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.vc9.palmrelay",
+      "sha256_cert_fingerprints": [
+        "AD:13:E2:DB:F9:C7:8E:DA:7F:3C:DE:CC:91:5C:91:93:2F:90:68:19:C8:10:21:32:3C:8C:5C:FC:90:A4:BA:10"
+      ]
+    }
+  }
+]

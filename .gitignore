@@ -15,3 +15,13 @@
 .externalNativeBuild
 .cxx
 local.properties
+/driver/build
+.env
+.env.*
+!.env.example
+*.p12
+*.dpapi
+*.apk
+*.idsig
+*.aab
+.keystore/

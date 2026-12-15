@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "kotlin-compose-minimal"
-include(":app")
+rootProject.name = "PalmRelay"
+include(":app", ":driver")

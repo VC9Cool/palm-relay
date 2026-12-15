@@ -4,15 +4,15 @@ plugins {
 }
 
 android {
-    namespace = "com.kotlin_compose_minimal"
+    namespace = "io.vc9.palmrelay"
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "com.kotlin_compose_minimal"
+        applicationId = "io.vc9.palmrelay"
         minSdk = 26
         targetSdk = 37
         versionCode = 1
-        versionName = "1.0"
+        versionName = "1.0.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -50,6 +50,11 @@ dependencies {
     implementation(libs.multimult)
     implementation(libs.seeker.connect)
     implementation(libs.seeker.connect.compose)
+    implementation("org.bouncycastle:bcprov-jdk18on:1.87")
+    implementation("com.google.zxing:core:3.5.4")
+    implementation("androidx.camera:camera-camera2:1.6.2")
+    implementation("androidx.camera:camera-lifecycle:1.6.2")
+    implementation("androidx.camera:camera-view:1.6.2")
     testImplementation(libs.junit)
     androidTestImplementation(platform(libs.androidx.compose.bom))
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
